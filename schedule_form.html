@@ -1,0 +1,24 @@
+<form action="assign_schedule.php" method="POST">
+    <!-- Section ID -->
+    <label for="section_id">Section ID:</label>
+    <input type="number" name="section_id" id="section_id" required>
+    <br><br>
+
+    <!-- Break Time -->
+    <h3>Break Time</h3>
+    <label for="break_start">Break Start:</label>
+    <input type="time" name="break_start" id="break_start" value="10:00">
+    <label for="break_end">Break End:</label>
+    <input type="time" name="break_end" id="break_end" value="10:15">
+    <br><br>
+
+    <!-- Lunch Break -->
+    <h3>Lunch Break</h3>
+    <label for="lunch_start">Lunch Start:</label>
+    <input type="time" name="lunch_start" id="lunch_start" value="12:00">
+    <label for="lunch_end">Lunch End:</label>
+    <input type="time" name="lunch_end" id="lunch_end" value="13:00">
+    <br><br>
+
+    <button type="submit">Assign Subject</button>
+</form>
